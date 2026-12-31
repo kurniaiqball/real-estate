@@ -58,7 +58,7 @@ const prevPage = () => {
         </div>
 
         <NuxtLink
-          to="/testimonials"
+          to=""
           class="flex min-h-[44px] shrink-0 items-center justify-center rounded-lg border border-[#262626] bg-[#1A1A1A] px-5 text-[12px] text-white transition-colors hover:bg-[#222222]"
         >
           View All Testimonials

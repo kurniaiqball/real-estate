@@ -50,7 +50,7 @@ const prevPage = () => {
         </div>
 
         <NuxtLink
-          to="/faqs"
+          to=""
           class="flex min-h-[44px] w-fit shrink-0 items-center justify-center rounded-lg border border-[#262626] bg-[#1A1A1A] px-5 text-[12px] text-white transition-colors hover:border-[#703BFF] hover:bg-[#703BFF]"
         >
           View All FAQs
@@ -76,7 +76,7 @@ const prevPage = () => {
 
           <div class="mt-5">
             <NuxtLink
-              to="/faqs"
+              to=""
               class="inline-flex items-center justify-center rounded-lg border border-[#262626] bg-[#1A1A1A] px-4 py-2.5 text-[10px] text-white transition-colors hover:border-[#703BFF] hover:bg-[#703BFF]"
             >
               Read More

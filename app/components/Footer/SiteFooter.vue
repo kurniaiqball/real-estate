@@ -135,7 +135,7 @@ const socialLinks = [
           </p>
 
           <NuxtLink
-            to="/terms"
+            to=""
             class="transition-colors hover:text-[#9B6BFF]"
           >
             Terms & Conditions

@@ -273,11 +273,11 @@ const handleSubmit = () => {
             />
             <span>
               I agree with
-              <NuxtLink to="/terms" class="text-white underline underline-offset-2">
+              <NuxtLink to="" class="text-white underline underline-offset-2">
                 Terms of Use
               </NuxtLink>
               and
-              <NuxtLink to="/privacy" class="text-white underline underline-offset-2">
+              <NuxtLink to="" class="text-white underline underline-offset-2">
                 Privacy Policy
               </NuxtLink>
             </span>
